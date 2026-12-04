@@ -716,7 +716,7 @@ body[data-page] main .collection-item .price small{text-align:left}
 body[data-page="archive"] .archive-grid>.editorial-image:nth-child(n){padding-top:0;margin-top:0;min-width:0}
 
 /* Floral Club: lightly rounded media itself, no decorative backing. */
-body[data-page="index"] .club-feature{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center;padding:clamp(60px,7vw,104px) var(--gutter);background:var(--paper);overflow:visible;isolation:isolate}
+body[data-page="index"] .club-feature{position:relative;display:grid;grid-template-columns:minmax(0,56fr) minmax(0,44fr);gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(60px,7vw,104px) var(--gutter);background:radial-gradient(ellipse at 40% 50%,#e5d7c2,transparent 75%);overflow:visible;isolation:isolate}
 body[data-page="index"] .club-feature:before{content:none}
 body[data-page="index"] .club-feature .club-image[data-soft-media]{width:100%;height:auto;max-height:none;aspect-ratio:auto;padding:0;box-sizing:border-box;background:transparent;border-radius:12px;overflow:hidden}
 body[data-page="index"] .club-feature .club-image[data-soft-media] picture{width:100%;height:auto;aspect-ratio:auto;overflow:hidden;border-radius:12px}
@@ -786,15 +786,15 @@ body[data-page="floral-club"] .membership{--section-tone:var(--page-tint)}
 body[data-page="house"] main .text-link,body[data-page="floral-club"] main .text-link{color:var(--page-accent)}
 
 /* The Club introduction and film inhabit one atmosphere, with no media masking. */
-body[data-page="floral-club"] .club-intro{background:linear-gradient(180deg,var(--paper),var(--page-tint) var(--tonal-fade),var(--page-tint) calc(100% - var(--tonal-fade)),var(--paper));padding-top:var(--tonal-fade);padding-bottom:var(--tonal-fade);align-items:center;gap:clamp(32px,6vw,90px)}
-body[data-page="floral-club"] .club-intro .film{border-radius:12px;overflow:hidden}
+body[data-page="floral-club"] .club-intro{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);max-width:1280px;margin:auto;background:radial-gradient(ellipse at 65% 50%,#dce4d5,transparent 75%);padding:64px 48px;align-items:center;gap:0}
+body[data-page="floral-club"] .club-intro .film{width:300px;max-width:90%;height:auto;aspect-ratio:9/16;justify-self:center;border-radius:12px;overflow:hidden}
 body[data-page="floral-club"] .club-intro video{object-fit:contain}
 @media(max-width:700px){body[data-page="floral-club"] .club-intro{grid-template-columns:1fr;gap:32px}body[data-page="floral-club"] .club-intro .film{grid-row:1}}
 
 .private-commissions,.selected-work{padding:clamp(64px,7vw,104px) var(--gutter);scroll-margin-top:110px}
 .private-commissions{background:linear-gradient(180deg,var(--paper),#ded2be var(--tonal-fade),#ded2be calc(100% - var(--tonal-fade)),var(--paper))}
-.commission-introduction{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
-.commission-introduction picture{aspect-ratio:4/5;border-radius:12px;overflow:hidden}
+.commission-introduction{display:grid;grid-template-columns:minmax(0,56fr) minmax(0,44fr);gap:clamp(32px,6vw,90px);align-items:center}
+.commission-introduction picture{aspect-ratio:auto;border-radius:12px;overflow:hidden}.commission-introduction img{height:auto;object-fit:contain}
 .commission-introduction p{margin-bottom:20px}.commission-introduction nav{display:flex;flex-wrap:wrap;gap:12px 24px}
 .commission-process{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}.commission-process h3{font-size:26px;margin:12px 0}
 .selected-work{background:linear-gradient(180deg,var(--paper),var(--page-tint) var(--tonal-fade),var(--page-tint) calc(100% - var(--tonal-fade)),var(--paper))}
@@ -810,13 +810,13 @@ body[data-page="house"] .house-cinema-screen{max-width:1440px;margin:auto;paddin
 body[data-page="house"] .house-cinema-film{width:auto;height:clamp(440px,65svh,640px);max-height:none;max-width:100%;aspect-ratio:9/16;border-radius:12px}
 body[data-page="house"] .house-cinema-title{justify-self:center;max-width:440px}
 body[data-page="house"] .house-cinema-title h1{font-size:clamp(64px,7.5vw,112px);line-height:1.04}
-body[data-page="house"] .house-motion-philosophy{grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,100px);padding:clamp(64px,7vw,104px) var(--gutter);align-items:center}
-body[data-page="house"] .house-philosophy-copy{max-width:450px;justify-self:center;padding:0}
+body[data-page="house"] .house-motion-philosophy{grid-template-columns:minmax(0,44fr) minmax(0,56fr);max-width:1280px;gap:0;padding:64px 48px;align-items:center;background:radial-gradient(ellipse at 65% 50%,#e8ddd3,transparent 75%)}
+body[data-page="house"] .house-philosophy-copy{max-width:410px;justify-self:start;padding:0 40px 0 0}
 body[data-page="house"] .house-philosophy-copy h2{font-size:clamp(40px,4.4vw,66px);margin-bottom:24px}
 .house-philosophy-study picture{border-radius:12px;overflow:hidden}.house-philosophy-study img{height:auto;object-fit:contain}.house-philosophy-study figcaption{display:block;margin-top:14px}
 body[data-page="house"] #ikebana{padding-top:0}
 body[data-page="house"] #ikebana .page-intro{padding:32px var(--gutter)}
-body[data-page="house"] .film-editorial{padding:64px var(--gutter);margin-bottom:0;gap:clamp(32px,7vw,100px);grid-template-columns:1fr 1fr}
+body[data-page="house"] .film-editorial{padding:64px var(--gutter);margin-bottom:0;gap:clamp(32px,5vw,72px);grid-template-columns:minmax(0,56fr) minmax(0,44fr)}
 body[data-page="house"] .film-editorial>.film{height:clamp(380px,42vw,560px);width:auto;max-height:none;aspect-ratio:9/16;border-radius:12px;overflow:hidden}
 body[data-page="house"] .film-editorial video{object-fit:contain}
 body[data-page="house"] .film-editorial .caption{display:block;margin-top:16px}
@@ -850,3 +850,20 @@ body[data-page] .site-header .header-utilities,body[data-page] .site-header .men
 
 /* Inner pages reveal more of the content passing beneath their colored glass. */
 body[data-page]:not([data-page="index"]) .site-header{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* Approved editorial pairings: natural portrait placement without decorative frames. */
+body[data-page="floral-club"] .club-intro>div:not(.film){max-width:520px}
+body[data-page="floral-club"] .club-intro h2{font-size:clamp(38px,4.1vw,58px);line-height:1.08}
+.leadership-grid{grid-template-columns:1fr;max-width:1180px;gap:72px}
+.leader-card{grid-template-columns:minmax(0,44fr) minmax(0,56fr);gap:clamp(32px,6vw,80px)}
+.leader-card figure{width:min(100%,360px);justify-self:center;aspect-ratio:3/4;border-radius:12px;background:transparent}
+.leader-card img{object-fit:contain}
+.leader-card:nth-child(even) figure{grid-column:2;grid-row:1}.leader-card:nth-child(even)>div{grid-column:1;grid-row:1}
+@media(max-width:768px){
+ body[data-page="index"] .club-feature,body[data-page="house"] .house-motion-philosophy,body[data-page="house"] .film-editorial,body[data-page="floral-club"] .club-intro,.commission-introduction,.commission-process,.leader-card{grid-template-columns:minmax(0,1fr);gap:28px}
+ body[data-page="index"] .club-feature,body[data-page="house"] .house-motion-philosophy,body[data-page="house"] .film-editorial,body[data-page="floral-club"] .club-intro{padding:40px 24px}
+ body[data-page="house"] .house-philosophy-copy{padding:0;max-width:none}
+ body[data-page="floral-club"] .club-intro .film{grid-row:1;width:min(100%,300px)}
+ .leader-card:nth-child(n) figure,.leader-card:nth-child(n)>div{grid-column:1;grid-row:auto}
+ .leader-card figure{width:min(100%,300px)}
+}
