@@ -1,0 +1,188 @@
+[
+  {
+    "id": "scarlet-sculpture",
+    "title": "scarlet sculpture",
+    "path": "assets/source-media/scarlet-sculpture.jpg",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "botanical-wall",
+    "title": "botanical wall",
+    "path": "assets/source-media/botanical-wall.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "green-study",
+    "title": "green study",
+    "path": "assets/source-media/green-study.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "branch-composition",
+    "title": "branch composition",
+    "path": "assets/source-media/branch-composition.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "orchid-console",
+    "title": "orchid console",
+    "path": "assets/source-media/orchid-console.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "ivory-salon",
+    "title": "ivory salon",
+    "path": "assets/source-media/ivory-salon.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "ceramic-study",
+    "title": "ceramic study",
+    "path": "assets/source-media/ceramic-study.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "white-composition",
+    "title": "white composition",
+    "path": "assets/source-media/white-composition.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "garden-light",
+    "title": "garden light",
+    "path": "assets/source-media/garden-light.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "window-garden",
+    "title": "window garden",
+    "path": "assets/source-media/window-garden.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "signature-orchids",
+    "title": "signature orchids",
+    "path": "assets/source-media/signature-orchids.jpeg",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "amber-composition",
+    "title": "amber composition",
+    "path": "assets/source-media/amber-composition.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "plum-study",
+    "title": "plum study",
+    "path": "assets/source-media/plum-study.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "branch-study",
+    "title": "branch study",
+    "path": "assets/source-media/branch-study.png",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "night-garden",
+    "title": "night garden",
+    "path": "assets/source-media/night-garden.jpeg",
+    "type": "Supplied photograph"
+  },
+  {
+    "id": "house-portrait",
+    "title": "house portrait",
+    "path": "assets/source-media/house-portrait.jpeg",
+    "type": "Supplied editorial photograph"
+  },
+  {
+    "id": "owner-1",
+    "title": "Pink stock · patterned ceramic vase",
+    "path": "assets/brand/owner-arrangement-1.png",
+    "type": "Edited derivative of supplied arrangement"
+  },
+  {
+    "id": "owner-2",
+    "title": "Mauve callas · black vessel",
+    "path": "assets/brand/owner-arrangement-2.png",
+    "type": "Edited derivative of supplied arrangement"
+  },
+  {
+    "id": "owner-3",
+    "title": "Blue hydrangea · white orchids",
+    "path": "assets/brand/owner-arrangement-3.png",
+    "type": "Edited derivative of supplied arrangement"
+  },
+  {
+    "id": "owner-4",
+    "title": "Red dahlias · tall callas",
+    "path": "assets/brand/owner-arrangement-4.png",
+    "type": "Edited derivative of supplied arrangement"
+  },
+  {
+    "id": "owner-5",
+    "title": "Blush flowers · pebble-filled vase",
+    "path": "assets/brand/owner-arrangement-5.png",
+    "type": "Edited derivative of supplied arrangement"
+  },
+  {
+    "id": "owner-6",
+    "title": "Pink carnations · sculptural glass",
+    "path": "assets/brand/owner-arrangement-6.png",
+    "type": "Edited derivative of supplied arrangement"
+  },
+  {
+    "id": "moss",
+    "title": "Moss wall artwork",
+    "path": "assets/brand/venue-owner-moss-wall-v2.png",
+    "type": "Edited derivative of supplied installation"
+  },
+  {
+    "id": "oval",
+    "title": "Oval floral artwork · Garden",
+    "path": "assets/brand/venue-garden-wall-art.png",
+    "type": "Generated concept · approved venue artwork"
+  },
+  {
+    "id": "oval-signature",
+    "title": "Oval floral artwork · Signature variation",
+    "path": "assets/brand/venue-signature-wall-art.png",
+    "type": "Generated concept · earlier variation"
+  },
+  {
+    "id": "framed-moss",
+    "title": "framed moss",
+    "path": "assets/concepts/framed-moss.png",
+    "type": "Generated concept"
+  },
+  {
+    "id": "floral-relief",
+    "title": "floral relief",
+    "path": "assets/concepts/floral-relief.png",
+    "type": "Generated concept"
+  },
+  {
+    "id": "modular-panels",
+    "title": "modular panels",
+    "path": "assets/concepts/modular-panels.png",
+    "type": "Generated concept"
+  },
+  {
+    "id": "coral-table",
+    "title": "coral table",
+    "path": "assets/concepts/coral-table.png",
+    "type": "Generated concept"
+  },
+  {
+    "id": "plum-table",
+    "title": "plum table",
+    "path": "assets/concepts/plum-table.png",
+    "type": "Generated concept"
+  },
+  {
+    "id": "jewel-table",
+    "title": "jewel table",
+    "path": "assets/concepts/jewel-table.png",
+    "type": "Generated concept"
+  }
+]
