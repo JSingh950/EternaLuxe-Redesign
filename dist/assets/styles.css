@@ -171,10 +171,10 @@ button,input,select,textarea{font-family:var(--sans)}
 
 /* 2026 editorial refinement: transparent masthead, concise navigation and varied framing. */
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
-.site-header{position:fixed;inset:0 0 auto;z-index:60;background:transparent;color:#fff9f0;border-bottom:1px solid transparent;transition:background .45s ease,border-color .45s ease,box-shadow .45s ease,backdrop-filter .45s ease}
+.site-header{position:fixed;inset:0 0 auto;z-index:60;background:rgba(var(--header-rgb),var(--header-alpha));color:var(--header-ink);border-bottom:1px solid transparent;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:background .45s ease,border-color .45s ease,box-shadow .45s ease,backdrop-filter .45s ease}
 .site-header .masthead{background:transparent}
 .site-header .wordmark img{filter:drop-shadow(0 1px 8px rgba(20,16,12,.3))}
-.site-header.is-scrolled,body:not([data-page="index"]):not([data-page="archive"]) .site-header{background:rgba(48,44,40,.84);border-bottom-color:rgba(255,255,255,.14);box-shadow:0 8px 30px rgba(22,18,15,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.site-header.is-scrolled,body:not([data-page="index"]):not([data-page="archive"]) .site-header{background:rgba(var(--header-rgb),var(--header-alpha));border-bottom-color:rgba(255,255,255,.14);box-shadow:0 8px 30px rgba(22,18,15,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
 body:not([data-page="index"]):not([data-page="archive"]) main{padding-top:88px}
 .desktop-nav{gap:clamp(24px,3vw,48px)}
 
@@ -207,7 +207,7 @@ body:not([data-page="index"]):not([data-page="archive"]) main{padding-top:88px}
 @media(max-width:1050px){.compact-footer{grid-template-columns:repeat(3,1fr)}.about-hero,.about-story{padding-left:8%;padding-right:8%}}
 @media(max-width:700px){
  body:not([data-page="index"]):not([data-page="archive"]) main{padding-top:76px}.contact-link,.bag-button>span,.menu-toggle>span:last-child,.desktop-nav{display:none}
- .site-header.is-scrolled,body:not([data-page="index"]):not([data-page="archive"]) .site-header{background:rgba(48,44,40,.9)}
+ .site-header.is-scrolled,body:not([data-page="index"]):not([data-page="archive"]) .site-header{background:rgba(var(--header-rgb),var(--header-alpha))}
  .page-intro{padding-top:42px;padding-bottom:34px}.page-intro h1{font-size:clamp(42px,14vw,62px)}
  .compact-footer{grid-template-columns:1fr 1fr}.compact-footer>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.compact-footer>div:last-child h3{grid-column:1/-1}.site-footer{padding-top:38px}.footer-bottom{margin-top:30px}
  .collection-grid .collection-item:nth-child(n){margin-top:0!important}.collection-grid .collection-item:nth-child(odd){margin-right:8%!important}.collection-grid .collection-item:nth-child(even){margin-left:8%!important}
@@ -834,3 +834,16 @@ body[data-page="house"] .selected-work{padding-top:64px;padding-bottom:64px}
  body[data-page="house"] .film-editorial>.film{height:auto;width:min(100%,280px);max-height:none}
  .selected-work-grid picture{height:auto;max-height:none}.selected-work-grid img{width:100%;max-height:none}
 }
+
+/* Page header palette: one shared treatment, deliberate contrast per surface. */
+:root{--header-rgb:48,44,40;--header-alpha:.9;--header-ink:#fff9f0;--header-logo-filter:drop-shadow(0 1px 8px rgba(20,16,12,.15))}
+body[data-page="index"]{--header-alpha:.88}
+body[data-page="index"] .site-header.is-scrolled{--header-alpha:.96}
+body[data-page="house"]{--header-rgb:58,15,52;--header-alpha:1}
+body[data-page="collections"]{--header-rgb:220,165,34;--header-alpha:1;--header-ink:#302c28;--header-logo-filter:brightness(0) opacity(.82)}
+body[data-page="floral-club"]{--header-rgb:169,85,25;--header-alpha:1}
+body[data-page="about"]{--header-rgb:159,174,145;--header-alpha:.92;--header-ink:#302c28;--header-logo-filter:brightness(0) opacity(.82)}
+body[data-page="enquiries"]{--header-rgb:91,70,50;--header-alpha:.92}
+body[data-page] .site-header .wordmark img{filter:var(--header-logo-filter)}
+body[data-page] .site-header .header-utilities,body[data-page] .site-header .menu-toggle{filter:none}
+.site-header a:focus-visible,.site-header button:focus-visible{outline-color:currentColor}
