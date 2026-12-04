@@ -1,0 +1,27 @@
+{
+  "purpose": "House Selected Work art-direction previews; live site unchanged",
+  "provenance": "Generated using the built-in image tool, referencing the user-provided creative mockup and owner-authorized arrangement derivatives",
+  "status": "Concept imagery, awaiting owner design selection; not a documented completed installation or final product photograph",
+  "placement": "Potential replacement art direction for house.html#selected-work",
+  "desktopGuidance": "Rebuild approved direction as responsive scenes using original owner arrangements and semantic HTML copy; do not ship the mockup as the entire page",
+  "mobileGuidance": "Art-direct separate stacked compositions, retaining complete vessels and readable copy instead of cropping the desktop bitmap",
+  "concepts": [
+    {
+      "file": "01-ivory-light.png",
+      "pieces": [
+        3,
+        5
+      ],
+      "direction": "Luminous ivory, champagne stone, connected floral scenes"
+    },
+    {
+      "file": "02-aubergine-gallery.png",
+      "pieces": [
+        1,
+        2,
+        6
+      ],
+      "direction": "Muted aubergine atmosphere, walnut and stone, spatial botanical sequence"
+    }
+  ]
+}
