@@ -849,4 +849,4 @@ body[data-page] .site-header .header-utilities,body[data-page] .site-header .men
 .site-header a:focus-visible,.site-header button:focus-visible{outline-color:currentColor}
 
 /* Inner pages reveal more of the content passing beneath their colored glass. */
-body:not([data-page="index"]) .site-header{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+body[data-page]:not([data-page="index"]) .site-header{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
