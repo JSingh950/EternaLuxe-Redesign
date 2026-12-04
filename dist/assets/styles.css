@@ -836,14 +836,14 @@ body[data-page="house"] .selected-work{padding-top:64px;padding-bottom:64px}
 }
 
 /* Page header palette: one shared treatment, deliberate contrast per surface. */
-:root{--header-rgb:48,44,40;--header-alpha:.9;--header-ink:#fff9f0;--header-logo-filter:drop-shadow(0 1px 8px rgba(20,16,12,.15))}
-body[data-page="index"]{--header-alpha:.88}
-body[data-page="index"] .site-header.is-scrolled{--header-alpha:.96}
-body[data-page="house"]{--header-rgb:58,15,52;--header-alpha:1}
-body[data-page="collections"]{--header-rgb:220,165,34;--header-alpha:1;--header-ink:#302c28;--header-logo-filter:brightness(0) opacity(.82)}
-body[data-page="floral-club"]{--header-rgb:169,85,25;--header-alpha:1}
-body[data-page="about"]{--header-rgb:159,174,145;--header-alpha:.92;--header-ink:#302c28;--header-logo-filter:brightness(0) opacity(.82)}
-body[data-page="enquiries"]{--header-rgb:91,70,50;--header-alpha:.92}
+:root{--header-rgb:48,44,40;--header-alpha:1;--header-ink:#fff9f0;--header-logo-filter:drop-shadow(0 1px 8px rgba(20,16,12,.15))}
+body[data-page="index"]{--header-alpha:1}
+body[data-page="index"] .site-header.is-scrolled{--header-alpha:1}
+body[data-page="house"]{--header-rgb:65,43,61;--header-alpha:1}
+body[data-page="collections"]{--header-rgb:184,151,75;--header-alpha:1;--header-ink:#302c28;--header-logo-filter:brightness(0) opacity(.82)}
+body[data-page="floral-club"]{--header-rgb:143,91,55;--header-alpha:1}
+body[data-page="about"]{--header-rgb:145,154,132;--header-alpha:1;--header-ink:#302c28;--header-logo-filter:brightness(0) opacity(.82)}
+body[data-page="enquiries"]{--header-rgb:86,72,59;--header-alpha:1}
 body[data-page] .site-header .wordmark img{filter:var(--header-logo-filter)}
 body[data-page] .site-header .header-utilities,body[data-page] .site-header .menu-toggle{filter:none}
 .site-header a:focus-visible,.site-header button:focus-visible{outline-color:currentColor}
