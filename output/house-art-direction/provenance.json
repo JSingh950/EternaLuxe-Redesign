@@ -22,6 +22,15 @@
         6
       ],
       "direction": "Muted aubergine atmosphere, walnut and stone, spatial botanical sequence"
+    },
+    {
+      "file": "03-house-page-context.png",
+      "direction": "Condensed House page context: retained opening film, philosophy, immersive aubergine Selected Work, enquiry CTA",
+      "status": "Generated preview only; omitted existing sections are not approved deletions",
+      "references": [
+        "Current live House opening screenshot",
+        "02-aubergine-gallery.png"
+      ]
     }
   ]
 }
