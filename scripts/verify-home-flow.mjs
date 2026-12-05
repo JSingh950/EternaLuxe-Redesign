@@ -1,0 +1,24 @@
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+const browser=await chromium.launch();
+await fs.mkdir('output/home-flow-review',{recursive:true});
+try{
+for(const [width,height] of [[375,812],[768,1024],[1440,900],[1920,1080],[1366,650]]){
+ const page=await browser.newPage({viewport:{width,height},reducedMotion:'reduce'});
+ await page.addInitScript(()=>sessionStorage.setItem('eternaluxe-opening-v1','complete'));
+ await page.goto('http://localhost:4193/',{waitUntil:'networkidle'});
+ if(await page.locator('[data-cookie=reject]').first().isVisible())await page.locator('[data-cookie=reject]').first().click();
+ await page.locator('.flow-club').scrollIntoViewIfNeeded();
+ for(const img of await page.locator('.home-flow img').all())await img.evaluate(i=>i.decode());
+ assert.equal(await page.locator('.home-flow video').count(),0);
+ assert.equal(await page.locator('.home-flow .text-link').count(),4);
+ assert.equal(await page.locator('[data-venue]').count(),1);
+ const report=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,clipped:[...document.querySelectorAll('.home-flow h2,.home-flow .text-link')].filter(e=>{let r=e.getBoundingClientRect();return r.left<0||r.right>innerWidth}),weight:getComputedStyle(document.querySelector('.home-flow .text-link')).fontWeight}));
+ assert.equal(report.overflow,false);assert.equal(report.clipped.length,0);assert.equal(report.weight,'400');
+ await page.evaluate(()=>scrollTo(0,0));
+ await page.screenshot({path:`output/home-flow-review/${width}.png`,fullPage:true});
+ await page.close();console.log(`${width}x${height}: images, links, overflow, rotation markup passed`);
+}
+const page=await browser.newPage({javaScriptEnabled:false,viewport:{width:375,height:812}});await page.goto('http://localhost:4193/');assert(await page.locator('.flow-opening').isVisible());assert(await page.locator('.flow-arrangement img').first().isVisible());await page.close();console.log('No-JavaScript visibility passed');
+}finally{await browser.close()}
