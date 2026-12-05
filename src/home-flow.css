@@ -34,9 +34,6 @@ body[data-page="index"] .flow-contact{text-align:center;max-width:650px;margin:-
 body[data-page="index"] .flow-contact h2{font-size:clamp(27px,2.9vw,41px)}
 body[data-page="index"] .flow-contact p{margin:10px auto 0}
 body[data-page="index"] .flow-contact .text-link{margin-top:2px}
-body[data-page="index"] .home-footer{text-align:center;background:#f4dfbd;padding:20px 24px 22px}
-.home-footer>a{display:block;width:220px;margin:auto}.home-footer>a img{height:auto;width:100%;filter:brightness(.25)}
-.home-information{font:400 12px/1.6 "Nunito Sans",sans-serif;margin:16px auto 0;max-width:850px;color:#5a3e2b}.home-information summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center}.home-information>div{padding:20px;text-align:left}.home-information p{margin-bottom:15px}.home-information nav{display:flex;gap:18px;flex-wrap:wrap}.home-information a,.home-information button{text-decoration:underline;text-underline-offset:5px}
 @media(max-width:700px){
 body[data-page="index"] .venue-hero{height:65vw;min-height:230px}
 body[data-page="index"] .home-flow{padding:0 20px}
@@ -58,10 +55,8 @@ body[data-page="index"] .flow-price{font-size:14px!important;margin-top:12px!imp
 body[data-page="index"] .flow-contact{max-width:65%;margin:-18px 0 0 auto;padding-bottom:12px}
 body[data-page="index"] .flow-contact h2{font-size:25px}
 body[data-page="index"] .flow-contact p br{display:none}
-.home-footer>a{width:170px}
 }
 @media(max-width:340px){body[data-page="index"] .home-flow{padding-inline:16px}body[data-page="index"] .home-flow h2{font-size:21px}body[data-page="index"] .home-flow .text-link{font-size:11px}}
-.home-information,.home-information summary{border:0!important}
 @media(max-width:700px){
 body[data-page="index"] .masthead{min-height:54px;padding:8px 20px}
 body[data-page="index"] .wordmark{width:140px}
