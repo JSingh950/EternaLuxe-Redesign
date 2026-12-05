@@ -41,7 +41,7 @@ try{
   const hero=await page.locator('.venue-hero').boundingBox();
   const desktopScene=await page.locator('.venue-table').boundingBox();
   assert.equal(Math.abs(desktopScene.width/desktopScene.height-2)<.01,true,'desktop venue preserves the entire 2:1 camera frame');
-  assert.equal(Math.abs(hero.height-1000)<2,true,'desktop venue fills the viewport');
+  assert.equal(Math.abs(hero.height-Math.min(1440*.56,860))<2,true,'desktop venue follows the approved compact reference framing');
   assert.equal(await page.locator('.venue-caption').count(),0,'homepage hero copy is removed');
   await context.close();
 
@@ -81,7 +81,7 @@ try{
   const mobileHero=await touchPage.locator('.venue-hero').boundingBox();
   const mobileScene=await touchPage.locator('.venue-table').boundingBox();
   assert.equal(Math.abs(mobileScene.width/mobileScene.height-2)<.01,true,'mobile venue preserves the full room without cropping');
-  assert.equal(Math.abs(mobileHero.height-375)<2,true,'mobile venue uses the approved tighter framing');
+  assert.equal(Math.abs(mobileHero.height-Math.max(230,375*.65))<2,true,'mobile venue uses the approved tighter reference framing');
   assert.equal(await touchPage.locator('.venue-caption').count(),0,'mobile homepage hero copy is removed');
   await touch.close();
 

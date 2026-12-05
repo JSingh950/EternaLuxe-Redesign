@@ -14,7 +14,7 @@ for(const [width,height] of [[375,812],[768,1024],[1440,900],[1920,1080],[1366,6
  for(const img of await page.locator('.home-flow img').all())await img.evaluate(i=>i.decode());
  for(const img of await page.locator('.home-flow img').all()){const r=await img.evaluate(i=>({src:i.currentSrc,display:i.getBoundingClientRect().width}));const native=await sharp('dist'+new URL(r.src).pathname).metadata();assert(native.width>=r.display*1.6,`Insufficient floral image resolution: ${JSON.stringify(r)}`);}
  assert.equal(await page.locator('.home-flow video').count(),0);
- assert.equal(await page.locator('.home-flow .text-link').count(),4);
+ assert.equal(await page.locator('.home-flow .text-link').count(),5);
  assert.equal(await page.locator('[data-venue]').count(),1);
  const report=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,clipped:[...document.querySelectorAll('.home-flow h2,.home-flow .text-link')].filter(e=>{let r=e.getBoundingClientRect();return r.left<0||r.right>innerWidth}),weight:getComputedStyle(document.querySelector('.home-flow .text-link')).fontWeight}));
  assert.equal(report.overflow,false);assert.equal(report.clipped.length,0);assert.equal(report.weight,'400');
