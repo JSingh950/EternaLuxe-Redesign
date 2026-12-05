@@ -1,5 +1,5 @@
 {
-  "version": "7228f1058ab8",
+  "version": "565405b32dc5",
   "pages": [
     "index.html",
     "house.html",
@@ -58,6 +58,7 @@
     "assets/concepts/modular-panels-960.webp",
     "assets/concepts/plum-table-480.webp",
     "assets/concepts/plum-table-960.webp",
+    "assets/contact-scene/reference-backdrop.webp",
     "assets/favicon.svg",
     "assets/fonts/cormorant-garamond-LICENSE.txt",
     "assets/fonts/cormorant-garamond-latin-400-italic.woff2",
