@@ -1,1 +1,17 @@
-{"status":"Concept illustration, not a documented installation or product photograph","source":"User supplied Contact page reference codex-clipboard-2f990ea3-8a18-47bb-b4db-3da83f4c7e7a.png","method":"Built-in image generation removed UI/text and reconstructed continuous background to match the supplied reference","scope":"Contact page scenic artwork only; text, navigation and enquiry fields are real HTML","note":"This deliberately follows the user's latest request to reproduce the supplied reference; depicted flowers are illustrative and are not new catalogue products"}
+{
+  "status": "Concept illustration, not a documented installation or product photograph",
+  "source": "User supplied Contact page reference codex-clipboard-2f990ea3-8a18-47bb-b4db-3da83f4c7e7a.png",
+  "method": "Built-in image generation removed UI/text and reconstructed continuous background to match the supplied reference",
+  "scope": "Contact page scenic artwork only; text, navigation and enquiry fields are real HTML",
+  "note": "This deliberately follows the user's latest request to reproduce the supplied reference; depicted flowers are illustrative and are not new catalogue products",
+  "sharpnessRevision": {
+    "sources": [
+      "hero-sharp.png",
+      "ending-sharp.png"
+    ],
+    "nativeDimensions": "1254 \u00d7 1254 each",
+    "method": "Built-in imagegen scene restoration using previous reference backdrop; same composition, detailed surfaces and flowers. Generated concept illustration.",
+    "export": "Native-size lossless desktop WebP; 960px high-quality mobile WebP; no enlargement",
+    "reason": "Previous full-page source was only 724px wide and was enlarged on export and display"
+  }
+}
