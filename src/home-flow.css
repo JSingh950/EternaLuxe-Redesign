@@ -1,8 +1,8 @@
 /* Reference-led homepage: responsive original floral layers and live typography. */
-body[data-page="index"]{background:#f4dfbd}
+body[data-page="index"]{--homepage-surface:linear-gradient(110deg,#f5e5cc,#f4dfbd 55%,#f7e3c6);background:var(--homepage-surface)}
 body[data-page="index"] .venue-hero{height:56vw;max-height:860px;min-height:0}
 body[data-page="index"] .venue-hero:after{content:"";position:absolute;inset:auto 0 0;height:70px;background:linear-gradient(transparent,#f4dfbd);pointer-events:none;z-index:4}
-body[data-page="index"] .home-flow{position:relative;background:linear-gradient(110deg,#f5e5cc,#f4dfbd 55%,#f7e3c6);padding:0 max(24px,calc((100vw - 1280px)/2));overflow:hidden;isolation:isolate}
+body[data-page="index"] .home-flow{position:relative;background:transparent;padding:0 max(24px,calc((100vw - 1280px)/2));overflow:hidden;isolation:isolate}
 body[data-page="index"] .home-flow section{position:relative;background:none;border:0;clip-path:none}
 body[data-page="index"] .home-flow h2{font:400 clamp(30px,4.2vw,62px)/1.16 "Nunito Sans",sans-serif;letter-spacing:-.035em;color:#5a3e2b}
 body[data-page="index"] .home-flow p{font:400 15px/1.55 "Nunito Sans",sans-serif;color:#5a3e2b;margin:14px 0}
