@@ -1,5 +1,5 @@
 {
-  "purpose": "House Selected Work art-direction previews; live site unchanged",
+  "purpose": "House art-direction previews, including a full-page editorial concept; no live changes from preview generation",
   "provenance": "Generated using the built-in image tool, referencing the user-provided creative mockup and owner-authorized arrangement derivatives",
   "status": "Concept imagery, awaiting owner design selection; not a documented completed installation or final product photograph",
   "placement": "Potential replacement art direction for house.html#selected-work",
@@ -31,6 +31,12 @@
         "Current live House opening screenshot",
         "02-aubergine-gallery.png"
       ]
+    },
+    {
+      "file": "04-entire-house-editorial.png",
+      "direction": "Full-page connected botanical scenes: opening, philosophy, Ikebana, Selected Work, compositions and installations, private enquiries",
+      "status": "Generated design concept only. Media thumbnails and copy are illustrative; retain original media and approved content in implementation. No deletions approved by this preview.",
+      "implementation": "Build responsive HTML and separately layered original owner assets; do not use this bitmap as a webpage."
     }
   ]
 }
