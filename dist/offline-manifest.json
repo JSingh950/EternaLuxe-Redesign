@@ -1,5 +1,5 @@
 {
-  "version": "86e543842282",
+  "version": "212589731c84",
   "pages": [
     "index.html",
     "house.html",
@@ -73,6 +73,14 @@
     "assets/fonts/nunito-sans-LICENSE.txt",
     "assets/fonts/nunito-sans-latin-400-normal.woff2",
     "assets/fonts/nunito-sans-latin-600-normal.woff2",
+    "assets/home-scene/arrangement-3-mobile.webp",
+    "assets/home-scene/arrangement-3.webp",
+    "assets/home-scene/arrangement-5-mobile.webp",
+    "assets/home-scene/arrangement-5.webp",
+    "assets/home-scene/club-mobile.webp",
+    "assets/home-scene/club.webp",
+    "assets/home-scene/setting-mobile.webp",
+    "assets/home-scene/setting.webp",
     "assets/house-scene/arrangement-1.webp",
     "assets/house-scene/arrangement-2.webp",
     "assets/house-scene/arrangement-6.webp",
