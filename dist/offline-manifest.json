@@ -1,5 +1,5 @@
 {
-  "version": "d96bfbfc76eb",
+  "version": "45f6529dcc80",
   "pages": [
     "index.html",
     "house.html",
@@ -77,6 +77,8 @@
     "assets/home-scene/arrangement-3.webp",
     "assets/home-scene/arrangement-5-mobile.webp",
     "assets/home-scene/arrangement-5.webp",
+    "assets/home-scene/club-complete-mobile.webp",
+    "assets/home-scene/club-complete.webp",
     "assets/home-scene/club-mobile.webp",
     "assets/home-scene/club.webp",
     "assets/home-scene/setting-mobile.webp",

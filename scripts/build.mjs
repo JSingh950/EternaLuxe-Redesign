@@ -20,7 +20,7 @@ for(const file of ['src/site.js','src/opening-state.js','src/styles.css','src/ho
 for(const file of ['scripts/prepare-orchid-film.mjs','dist/assets/media/orchid-film.mp4','dist/assets/media/orchid-film.webm'])assetHasher.update(await fs.readFile(file));
 for(const file of ['src/contact.mjs','src/botanical-campaign.mjs','src/house-gallery.mjs','scripts/prepare-house-scene.mjs'])assetHasher.update(await fs.readFile(file));
 for(const file of ['assets/contact-scene/hero-sharp.png','assets/contact-scene/ending-sharp.png'])assetHasher.update(await fs.readFile(file));
-for(const file of ['scripts/prepare-home-scene.mjs','assets/home-scene/setting.png','assets/home-scene/club-extraction.png'])assetHasher.update(await fs.readFile(file));
+for(const file of ['scripts/prepare-home-scene.mjs','assets/home-scene/setting.png','assets/home-scene/club-complete.png'])assetHasher.update(await fs.readFile(file));
 assetHasher.update(await fs.readFile('src/home-flow.mjs'));
 const assetVersion=assetHasher.digest('hex').slice(0,12);
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');

@@ -2,5 +2,6 @@
   "setting": "Generated empty stone and plaster setting referencing the approved homepage; concept imagery, no products generated",
   "club": "Background extraction from existing assets/source-media/signature-orchids.jpeg; imagegen derivative, not a new arrangement",
   "arrangements": "Direct lossless exports from original owner-arrangement-3.png and owner-arrangement-5.png, no generative edits",
-  "rendering": "Native-resolution separate scenery and product layers; real HTML text; no whole-page screenshot; desktop lossless, responsive mobile variants"
+  "rendering": "Native-resolution separate scenery and product layers; real HTML text; no whole-page screenshot; desktop lossless, responsive mobile variants",
+  "consoleCompletion": "club-complete.png: imagegen edit of existing club-extraction.png, completing cropped walnut/marble console edges while retaining the existing floral composition; original extraction retained for rollback."
 }
