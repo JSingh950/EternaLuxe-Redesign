@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-05",
+  "placement": "House Selected Work immersive gallery",
+  "backgrounds": {
+    "desktop.png": "Built-in image generation; empty 3:2 architectural setting",
+    "mobile.png": "Built-in image generation; coordinated empty 2:3 mobile setting"
+  },
+  "references": [
+    "output/house-art-direction/02-aubergine-gallery.png"
+  ],
+  "status": "Concept setting approved by user art-direction request; not a completed installation",
+  "ownerPieces": [
+    "assets/brand/owner-arrangement-1.png",
+    "assets/brand/owner-arrangement-2.png",
+    "assets/brand/owner-arrangement-6.png"
+  ],
+  "processing": "Original cutout derivatives retained; transparent padding trimmed and optimized to WebP for responsive layered presentation",
+  "desktopGuidance": "Background and overlays share normalized positions; no product cropping",
+  "mobileGuidance": "Separate setting and layout at 768px and below; complete arrangements and vessels",
+  "rights": "Generated setting for this project; owner arrangement authorization recorded in assets/brand/owner-arrangements-provenance.md"
+}

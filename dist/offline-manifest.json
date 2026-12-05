@@ -1,5 +1,5 @@
 {
-  "version": "4a31555c1bff",
+  "version": "f1e69f011f22",
   "pages": [
     "index.html",
     "house.html",
@@ -68,6 +68,11 @@
     "assets/fonts/nunito-sans-LICENSE.txt",
     "assets/fonts/nunito-sans-latin-400-normal.woff2",
     "assets/fonts/nunito-sans-latin-600-normal.woff2",
+    "assets/house-scene/arrangement-1.webp",
+    "assets/house-scene/arrangement-2.webp",
+    "assets/house-scene/arrangement-6.webp",
+    "assets/house-scene/desktop.webp",
+    "assets/house-scene/mobile.webp",
     "assets/media/amber-composition-1280.avif",
     "assets/media/amber-composition-1280.webp",
     "assets/media/amber-composition-1920.avif",
