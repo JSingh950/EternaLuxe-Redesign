@@ -113,7 +113,7 @@ export function createApp({dataDir=process.env.DATA_DIR||path.join(root,'.runtim
           if(type!=='withdrawal'&&(v.terms!=='on'||v.privacy!=='on'))return json(res,400,{error:'Please accept the Terms and acknowledge the Privacy Policy.'});
           const clean={email:v.email.trim().toLowerCase()};
           if(type==='enquiry'){
-            for(const [field,max]of Object.entries({name:120,project:60,date:10,location:180,budget:80,palette:160,scale:160,message:4000})){
+            for(const [field,max]of Object.entries({name:120,phone:120,project:60,date:10,location:180,budget:80,palette:160,scale:160,message:4000})){
               if(typeof (v[field]??'')!=='string'||(v[field]||'').length>max)return json(res,400,{error:`Check the ${field} field.`});clean[field]=(v[field]||'').trim();
             }
             if(!clean.name||!clean.location||!clean.message||!['An arrangement','Floral Club','Residential','Hospitality','Corporate','Events','Other'].includes(clean.project))return json(res,400,{error:'Complete your name, project, location and message.'});
