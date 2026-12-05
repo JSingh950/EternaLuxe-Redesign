@@ -1,0 +1,98 @@
+[
+  {
+    "name": "home",
+    "width": 1440,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 18,
+    "videos": 0
+  },
+  {
+    "name": "home",
+    "width": 375,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 18,
+    "videos": 0
+  },
+  {
+    "name": "house",
+    "width": 1440,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 11,
+    "videos": 3
+  },
+  {
+    "name": "house",
+    "width": 375,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 11,
+    "videos": 3
+  },
+  {
+    "name": "collections",
+    "width": 1440,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 21,
+    "videos": 0
+  },
+  {
+    "name": "collections",
+    "width": 375,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 21,
+    "videos": 0
+  },
+  {
+    "name": "floral-club",
+    "width": 1440,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 0,
+    "videos": 1
+  },
+  {
+    "name": "floral-club",
+    "width": 375,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 0,
+    "videos": 1
+  },
+  {
+    "name": "about",
+    "width": 1440,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 3,
+    "videos": 0
+  },
+  {
+    "name": "about",
+    "width": 375,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 3,
+    "videos": 0
+  },
+  {
+    "name": "contact",
+    "width": 1440,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 1,
+    "videos": 0
+  },
+  {
+    "name": "contact",
+    "width": 375,
+    "brokenImages": 0,
+    "overflow": 0,
+    "images": 1,
+    "videos": 0
+  }
+]
